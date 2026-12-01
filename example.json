@@ -1,0 +1,45 @@
+{
+  "request": {
+    "build": [
+      {
+        "name": "bundle.js",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "bytes": 9
+      },
+      {
+        "name": "manifest.json",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "bytes": 3
+      }
+    ],
+    "release": [
+      {
+        "name": "bundle.js",
+        "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "bytes": 9
+      },
+      {
+        "name": "style.css",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "bytes": 2
+      }
+    ]
+  },
+  "result": {
+    "matched": [],
+    "missing": [
+      "manifest.json"
+    ],
+    "unexpected": [
+      "style.css"
+    ],
+    "mismatched": [
+      {
+        "name": "bundle.js",
+        "fields": [
+          "sha256"
+        ]
+      }
+    ]
+  }
+}
